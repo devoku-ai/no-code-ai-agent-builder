@@ -1,0 +1,5 @@
+Pull last week's clicks from our affiliate portal into the Partner Report sheet.
+Sign in to the portal, open the clicks page and copy each partner's total.
+Run it every Monday at 8 a.m.
+Email me a short summary with only the partners that have fewer than 10 clicks.
+Never change a payout. Ask me first if anything looks wrong.
