@@ -281,6 +281,7 @@ Devoku computers start from USD 39 a month billed monthly, or with 1.5 months fr
 - [ai-agent-automation](https://github.com/devoku-ai/ai-agent-automation): lint scheduled agent job specs and plan runs and cost.
 - [agentic-ai-governance](https://github.com/devoku-ai/agentic-ai-governance): check an agent action log against a permission policy.
 - [what-are-ai-agents](https://github.com/devoku-ai/what-are-ai-agents): a four question test that sorts bots into chatbot, workflow or agent.
+- [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): watch your agents in one place once the first one is running.
 
 ## Contributing
 
